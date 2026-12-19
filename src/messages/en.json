@@ -1,0 +1,767 @@
+{
+  "metadata": {
+    "siteName": "BOX BUILD CONSTRUCTION",
+    "siteDescription": "Comprehensive general contracting services across Saudi Arabia since 2010 — construction, design, fit-out, project management, and electromechanical works.",
+    "tagline": "Building Excellence Across the Kingdom"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "projects": "Projects",
+    "clients": "Clients",
+    "contact": "Contact",
+    "requestQuote": "Request a Quote",
+    "language": "Language",
+    "languageEn": "English",
+    "languageAr": "العربية",
+    "admin": "Admin",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "mainNav": "Main navigation"
+  },
+  "home": {
+    "hero": {
+      "badge": "Since 2010",
+      "headline": "Building Excellence Across the Kingdom",
+      "subheadline": "Box Build Contracting Company delivers comprehensive general contracting services for government and private projects across Saudi Arabia.",
+      "ctaPrimary": "Request a Quote",
+      "ctaSecondary": "Explore Projects"
+    },
+    "stats": {
+      "title": "Our Impact",
+      "projects": "Projects Delivered",
+      "years": "Years of Experience",
+      "clients": "Clients Served",
+      "expertise": "Areas of Expertise",
+      "regions": "Regions Served",
+      "services": "Core Services"
+    },
+    "aboutPreview": {
+      "title": "Who We Are",
+      "subtitle": "A distinguished national contractor aligned with Vision 2030",
+      "body": "We specialize in comprehensive general contracting and execute large-scale projects including hospitals, universities, financial centers, malls, and hospitality developments."
+    },
+    "services": {
+      "title": "Our Services",
+      "subtitle": "End-to-end solutions from design to delivery",
+      "viewAll": "View all services"
+    },
+    "projects": {
+      "title": "Featured Projects",
+      "subtitle": "Landmark work across the Kingdom",
+      "viewAll": "View all projects"
+    },
+    "clients": {
+      "title": "Trusted Partners",
+      "subtitle": "Organizations we are proud to serve"
+    },
+    "cta": {
+      "title": "Ready to build your next project?",
+      "subtitle": "Speak with our team about scope, timelines, and quality standards.",
+      "button": "Contact Us",
+      "secondary": "Explore Projects"
+    }
+  },
+  "about": {
+    "title": "About Us",
+    "subtitle": "National excellence in general contracting since 2010",
+    "overview": {
+      "title": "Company Overview",
+      "body": "Box Build Contracting Company is a distinguished national company aligned with the vision of His Royal Highness the Crown Prince and Vision 2030, investing in qualified talent to support major government and private developments."
+    },
+    "history": {
+      "title": "Our History",
+      "body": "Since 2010 we have grown a proven track record from financial cities and universities to hospitals, malls, banks, and hospitality projects across Saudi Arabia.",
+      "milestones": {
+        "founded": {
+          "year": "2010",
+          "title": "Company founded",
+          "description": "Box Build Contracting Company began its journey in Saudi Arabia, focused on comprehensive general contracting with quality and safety at the core."
+        },
+        "growth": {
+          "year": "Growth",
+          "title": "Major projects across the Kingdom",
+          "description": "Delivery expanded across financial cities, universities, hospitals, malls, banks, and hospitality developments — building a proven national track record."
+        },
+        "vision": {
+          "year": "Vision 2030",
+          "title": "Aligned with national development",
+          "description": "The company advanced in step with Vision 2030, supporting major government and private developments with qualified talent and disciplined execution."
+        },
+        "today": {
+          "year": "Today",
+          "title": "Continuing excellence",
+          "description": "Box Build continues to deliver comprehensive contracting with superior craftsmanship, on-time performance, and uncompromising quality control."
+        }
+      }
+    },
+    "vision": {
+      "title": "Vision",
+      "body": "Comprehensive leadership in general contracting with a distinctive footprint in managing and delivering major projects."
+    },
+    "mission": {
+      "title": "Mission",
+      "body": "Deliver comprehensive contracting services with superior craftsmanship, on-time delivery, strict quality control, and uncompromising safety."
+    },
+    "values": {
+      "title": "Values",
+      "items": {
+        "quality": "Quality monitoring",
+        "safety": "Safety commitment",
+        "deadlines": "Deadline adherence",
+        "science": "Scientific foundations",
+        "talent": "Investment in qualified talent",
+        "vision2030": "Support for Vision 2030 projects"
+      },
+      "details": {
+        "quality": "Works receive direct daily monitoring on site to ensure quality and productivity across every stage of delivery.",
+        "safety": "Great importance is placed on safety during the execution of works, alongside strict quality control.",
+        "deadlines": "Projects are delivered with adherence to timelines as part of the company's commitment to superior craftsmanship.",
+        "science": "Project delivery is grounded in technical discipline and sound engineering practice across planning and execution.",
+        "vision2030": "Box Build supports national development projects aligned with Vision 2030 across government and private work.",
+        "talent": "The company invests in qualified human talent to deliver comprehensive general contracting with consistency and care."
+      }
+    },
+    "strengths": {
+      "title": "Strengths",
+      "body": "Letters of appreciation across the Kingdom, daily on-site quality monitoring, and expertise in hospitals, universities, entertainment, sports, and financial centers."
+    },
+    "expertise": {
+      "title": "Our Expertise",
+      "subtitle": "Large-scale project types delivered across the Kingdom",
+      "items": {
+        "hospitals": {
+          "title": "Hospitals",
+          "description": "Execution of major healthcare facilities with disciplined quality control and on-site monitoring."
+        },
+        "universities": {
+          "title": "Universities",
+          "description": "Delivery of university developments that demand precise coordination and superior craftsmanship."
+        },
+        "educational": {
+          "title": "Educational Centers",
+          "description": "Comprehensive contracting for educational facilities supporting learning environments across the Kingdom."
+        },
+        "entertainment": {
+          "title": "Entertainment Centers",
+          "description": "Large entertainment developments delivered with attention to timelines, safety, and finish quality."
+        },
+        "sports": {
+          "title": "Sports Centers",
+          "description": "Sports facility projects executed under strict quality standards and careful site supervision."
+        },
+        "financial": {
+          "title": "Financial Centers",
+          "description": "Major financial-center and related developments managed with rigorous project control."
+        }
+      }
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "subtitle": "Quick answers about Box Build, our services, and how we deliver construction projects.",
+      "contactTitle": "Still have questions?",
+      "contactBody": "Our team is happy to discuss your project with you.",
+      "items": {
+        "company": {
+          "question": "Who is Box Build Contracting Company?",
+          "answer": "Box Build is a Saudi general contracting company operating since 2010. We deliver comprehensive construction and technical services for government and private clients across the Kingdom, with a focus on quality, safety, and on-time delivery. The company is aligned with Saudi Vision 2030 and supports national development projects."
+        },
+        "services": {
+          "question": "What services does Box Build offer?",
+          "answer": "We provide construction, architectural design, interior design and fit-out, project management, electrical and mechanical works, and firefighting systems — so a single partner can cover your project from design through delivery."
+        },
+        "sectors": {
+          "question": "What types of projects do you build?",
+          "answer": "Our portfolio includes hospitals, universities, educational centers, entertainment and sports centers, financial centers, malls, banks, and hotels. Browse 21 delivered projects on our Projects page."
+        },
+        "finishing": {
+          "question": "Do you handle finishing, flooring, HVAC, and facade works?",
+          "answer": "Yes. Alongside core construction, our project work covers interior finishing, flooring and marble, HVAC, firefighting systems, and facade works, all executed under the same quality controls."
+        },
+        "quality": {
+          "question": "How do you ensure quality and safety on site?",
+          "answer": "Works receive direct daily monitoring on site, supported by strict quality control and a strong commitment to safety at every stage of execution."
+        },
+        "coverage": {
+          "question": "Where do you operate?",
+          "answer": "We are based in Riyadh and have delivered projects across Saudi Arabia, including Riyadh, Tabuk, Najran, Al-Jawf, Hafar Al-Batin, Taif, and Dawadmi."
+        },
+        "quote": {
+          "question": "How can I request a quote or discuss my project?",
+          "answer": "Use our Contact page to share your project's location, scope, and timeline, or call or email our team. We respond promptly and will follow up to discuss your requirements."
+        }
+      }
+    },
+    "cta": "Work with us"
+  },
+  "services": {
+    "title": "Services",
+    "subtitle": "Integrated contracting and technical capabilities",
+    "scopeLabel": "Scope of work",
+    "requestService": "Request this service",
+    "detailBack": "Back to services",
+    "items": {
+      "construction": "Construction",
+      "architectural-design": "Architectural Design",
+      "interior-design-fit-out": "Interior Design & Fit-out",
+      "project-management": "Project Management",
+      "electrical-mechanical": "Electrical & Mechanical",
+      "firefighting-systems": "Firefighting Systems"
+    }
+  },
+  "projects": {
+    "title": "Projects",
+    "subtitle": "21 real projects from our company profile",
+    "filters": {
+      "all": "All",
+      "construction": "Construction",
+      "firefighting": "Firefighting",
+      "finishing": "Finishing",
+      "flooring": "Flooring",
+      "hvac": "HVAC",
+      "facade": "Facade"
+    },
+    "empty": "No projects match this filter.",
+    "scopeLabel": "Scope",
+    "detailBack": "Back to projects",
+    "related": "More projects",
+    "galleryLabel": "Project photos",
+    "categoriesLabel": "Project categories"
+  },
+  "clients": {
+    "title": "Clients",
+    "subtitle": "Partners and organizations across the Kingdom",
+    "empty": "Client list will appear here soon.",
+    "visitWebsite": "Visit website"
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Tell us about your project — we respond promptly.",
+    "info": {
+      "title": "Get in touch",
+      "phone": "Phone",
+      "email": "Email",
+      "address": "Address",
+      "website": "Website",
+      "instagram": "Instagram",
+      "linkedin": "LinkedIn",
+      "twitter": "X / Twitter",
+      "facebook": "Facebook"
+    },
+    "form": {
+      "fullName": "Full name",
+      "fullNamePlaceholder": "Your name",
+      "email": "Email address",
+      "emailPlaceholder": "you@company.com",
+      "phone": "Phone (optional)",
+      "phonePlaceholder": "+966 5XXXXXXXX",
+      "service": "Service required",
+      "servicePlaceholder": "Select a service",
+      "projectDetails": "Project details",
+      "projectDetailsPlaceholder": "Describe location, scope, timeline, and any key requirements.",
+      "submit": "Send message",
+      "submitting": "Sending…",
+      "successTitle": "Message sent",
+      "successBody": "Thank you. Our team will contact you shortly.",
+      "errorTitle": "Could not send",
+      "errorBody": "Please check your details and try again."
+    },
+    "validation": {
+      "fullNameRequired": "Full name is required.",
+      "fullNameMin": "Name must be at least 2 characters.",
+      "fullNameInvalid": "Enter a valid name using letters only (Arabic or English).",
+      "emailRequired": "Email is required.",
+      "emailInvalid": "Enter a valid email address with a proper domain (example: name@company.com).",
+      "phoneInvalid": "Enter a valid international phone number (e.g. +966 5X XXX XXXX).",
+      "serviceRequired": "Please select a service.",
+      "projectDetailsRequired": "Project details are required.",
+      "projectDetailsMin": "Please provide at least 20 characters of detail."
+    },
+    "map": {
+      "title": "Our location",
+      "caption": "Riyadh, Kingdom of Saudi Arabia",
+      "openMaps": "Open in Google Maps"
+    }
+  },
+  "legal": {
+    "updatedLabel": "Last updated",
+    "updatedDate": "December 19, 2026",
+    "onThisPage": "On this page",
+    "questionsTitle": "Questions about this document?",
+    "questionsBody": "Our team is happy to answer your questions.",
+    "terms": {
+      "title": "Terms & Conditions",
+      "subtitle": "The rules that govern your use of the Box Build website",
+      "intro": "These Terms & Conditions govern your access to and use of the Box Build Contracting Company website. By using this website you agree to these terms. If you do not agree, please do not use the website.",
+      "sections": [
+        {
+          "title": "Acceptance of Terms",
+          "paragraphs": [
+            "By accessing or browsing this website, you confirm that you have read, understood, and agreed to be bound by these Terms & Conditions and our Privacy Policy.",
+            "These terms apply to all visitors and users of the website, in both its Arabic and English versions."
+          ]
+        },
+        {
+          "title": "About Us",
+          "paragraphs": [
+            "This website is operated by Box Build Contracting Company (BOX BUILD CONSTRUCTION), a general contracting company based in Riyadh, Kingdom of Saudi Arabia. The website presents our company, services, and projects, and allows you to contact us."
+          ]
+        },
+        {
+          "title": "Use of the Website",
+          "paragraphs": [
+            "You agree to use the website only for lawful purposes and in a way that does not infringe the rights of others or restrict their use of the website. You must not:"
+          ],
+          "bullets": [
+            "Attempt to gain unauthorized access to the website, its servers, or any connected systems.",
+            "Introduce viruses, malicious code, or any material that could harm the website or its users.",
+            "Copy, scrape, or republish website content on a large scale without our written permission.",
+            "Submit false, misleading, or abusive information through our contact form."
+          ]
+        },
+        {
+          "title": "Services and Project Information",
+          "paragraphs": [
+            "Information about our services and projects is provided for general information only. Descriptions, scopes, dates, and project details may be summarized and do not constitute an offer, quotation, or binding commitment.",
+            "Any engagement with Box Build is governed by a separate written contract agreed between the parties. Project photographs may be illustrative and may not depict the specific project described."
+          ]
+        },
+        {
+          "title": "Enquiries and Communications",
+          "paragraphs": [
+            "Submitting an enquiry through the contact form does not create a contract or any obligation on either party. We respond to enquiries as promptly as we reasonably can, but we do not guarantee a specific response time.",
+            "You are responsible for ensuring that the details you provide are accurate."
+          ]
+        },
+        {
+          "title": "Intellectual Property",
+          "paragraphs": [
+            "All content on this website — including the Box Build name and logo, text, graphics, layout, and project materials — is owned by or licensed to Box Build Contracting Company and is protected by applicable intellectual property laws.",
+            "Logos and names of clients and partners belong to their respective owners and are shown only to identify the organizations we have worked with.",
+            "You may view and print pages for personal, non-commercial reference. Any other use requires our prior written consent."
+          ]
+        },
+        {
+          "title": "Third-Party Links and Services",
+          "paragraphs": [
+            "The website may link to or embed third-party services, such as maps and social media. We do not control these services and are not responsible for their content, availability, or privacy practices."
+          ]
+        },
+        {
+          "title": "Disclaimer",
+          "paragraphs": [
+            "We make reasonable efforts to keep the website accurate and available, but it is provided on an “as is” and “as available” basis without warranties of any kind, to the extent permitted by law.",
+            "We do not guarantee that the website will be uninterrupted, error-free, or free of harmful components."
+          ]
+        },
+        {
+          "title": "Limitation of Liability",
+          "paragraphs": [
+            "To the fullest extent permitted by applicable law, Box Build Contracting Company will not be liable for any indirect or consequential loss arising from your use of, or inability to use, the website or your reliance on its content.",
+            "Nothing in these terms limits any liability that cannot be limited under applicable law."
+          ]
+        },
+        {
+          "title": "Changes to These Terms",
+          "paragraphs": [
+            "We may update these Terms & Conditions from time to time. The latest version is always published on this page with its update date. Continued use of the website after changes are published means you accept the revised terms."
+          ]
+        },
+        {
+          "title": "Governing Law",
+          "paragraphs": [
+            "These terms are governed by the laws of the Kingdom of Saudi Arabia. Any dispute arising from them is subject to the jurisdiction of the competent authorities in the Kingdom of Saudi Arabia."
+          ]
+        },
+        {
+          "title": "Contact Us",
+          "paragraphs": [
+            "If you have any questions about these Terms & Conditions, please reach out through the contact details on our Contact page."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Privacy Policy",
+      "subtitle": "How we collect, use, and protect your personal information",
+      "intro": "Box Build Contracting Company respects your privacy. This Privacy Policy explains what personal information we collect through this website, how we use it, and the choices you have.",
+      "sections": [
+        {
+          "title": "Who We Are",
+          "paragraphs": [
+            "Box Build Contracting Company (BOX BUILD CONSTRUCTION) is a general contracting company based in Riyadh, Kingdom of Saudi Arabia. We are responsible for the personal information collected through this website."
+          ]
+        },
+        {
+          "title": "Information We Collect",
+          "paragraphs": [
+            "We collect only the information needed to run the website and respond to you:"
+          ],
+          "bullets": [
+            "Information you provide: your full name, email address, phone number (optional), the service you are interested in, and the project details you write in our contact form.",
+            "Technical information: basic data such as browser type, device, pages visited, and approximate region, generated when you visit the website.",
+            "Preferences: your selected language, saved so the website opens in the language you chose."
+          ]
+        },
+        {
+          "title": "How We Use Your Information",
+          "paragraphs": [
+            "We use your information for the following purposes:"
+          ],
+          "bullets": [
+            "To respond to your enquiries and discuss your project.",
+            "To provide, maintain, and improve the website and its content.",
+            "To keep the website secure and prevent misuse.",
+            "To comply with legal and regulatory obligations."
+          ],
+          "after": [
+            "We do not sell or rent your personal information to third parties."
+          ]
+        },
+        {
+          "title": "Sharing Your Information",
+          "paragraphs": [
+            "We share personal information only with trusted service providers that help us host the website, store enquiries, and operate its services, and only as needed for those purposes.",
+            "We may also disclose information when required by law or by a competent authority, or to protect our rights and the safety of others."
+          ]
+        },
+        {
+          "title": "Cookies and Local Storage",
+          "paragraphs": [
+            "The website uses a small number of essential cookies and similar technologies, such as the one that remembers your language choice. These are needed for the website to work as expected.",
+            "You can clear or block cookies in your browser settings. The website will still work, but your language preference may not be remembered."
+          ]
+        },
+        {
+          "title": "Third-Party Services",
+          "paragraphs": [
+            "Some pages may include third-party content, such as an embedded map or links to social media. These providers may collect information according to their own privacy policies, which we encourage you to review."
+          ]
+        },
+        {
+          "title": "Data Retention",
+          "paragraphs": [
+            "We keep enquiries and related information only as long as needed to respond to you, manage our business relationship, and meet legal obligations. After that, the information is deleted or anonymized."
+          ]
+        },
+        {
+          "title": "Data Security",
+          "paragraphs": [
+            "We apply reasonable technical and organizational measures to protect your information from unauthorized access, loss, or misuse. However, no method of transmission over the internet is completely secure, and we cannot guarantee absolute security."
+          ]
+        },
+        {
+          "title": "Your Rights",
+          "paragraphs": [
+            "Subject to applicable law, including the Personal Data Protection Law of the Kingdom of Saudi Arabia, you may have the right to:"
+          ],
+          "bullets": [
+            "Request access to the personal information we hold about you.",
+            "Ask us to correct inaccurate or incomplete information.",
+            "Request deletion of your information, where applicable.",
+            "Withdraw your consent to our processing of your information."
+          ],
+          "after": [
+            "To exercise these rights, contact us using the details on our Contact page."
+          ]
+        },
+        {
+          "title": "Children’s Privacy",
+          "paragraphs": [
+            "This website is intended for businesses and adults. We do not knowingly collect personal information from children."
+          ]
+        },
+        {
+          "title": "Changes to This Policy",
+          "paragraphs": [
+            "We may update this Privacy Policy from time to time. The latest version is always available on this page with its update date."
+          ]
+        },
+        {
+          "title": "Contact Us",
+          "paragraphs": [
+            "If you have questions or requests about this Privacy Policy or your personal information, please contact us through the details on our Contact page."
+          ]
+        }
+      ]
+    }
+  },
+  "footer": {
+    "company": "BOX BUILD CONSTRUCTION",
+    "companyAr": "شركة إعمار الصندوق للمقاولات",
+    "tagline": "Comprehensive general contracting across Saudi Arabia.",
+    "quickLinks": "Quick links",
+    "contact": "Contact",
+    "followUs": "Follow us",
+    "rights": "All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions",
+    "legalNav": "Legal"
+  },
+  "common": {
+    "learnMore": "Learn more",
+    "exploreProjects": "Explore projects",
+    "contactUs": "Contact us",
+    "readMore": "Read more",
+    "since": "Since",
+    "location": "Location",
+    "year": "Year",
+    "category": "Category",
+    "viewProject": "View project",
+    "loading": "Loading…",
+    "error": "Something went wrong.",
+    "retry": "Try again",
+    "notFound": "Page not found",
+    "notFoundDescription": "The page you are looking for does not exist.",
+    "backHome": "Back to home",
+    "featured": "Featured",
+    "published": "Published",
+    "draft": "Draft",
+    "yes": "Yes",
+    "no": "No"
+  },
+  "admin": {
+    "brand": "Box Build Admin",
+    "demoMode": "Demo mode — Supabase not configured. Data is read from local seed.",
+    "login": {
+      "title": "Admin sign in",
+      "subtitle": "Manage projects, content, and messages.",
+      "email": "Email",
+      "password": "Password",
+      "submit": "Sign in",
+      "submitting": "Signing in…",
+      "demoSubmit": "Continue in demo mode",
+      "demoHint": "When Supabase is not configured, use demo mode to explore the dashboard.",
+      "error": "Invalid email or password.",
+      "success": "Welcome back."
+    },
+    "nav": {
+      "overview": "Overview",
+      "projects": "Projects",
+      "services": "Services",
+      "clients": "Clients",
+      "media": "Media",
+      "messages": "Messages",
+      "content": "Content",
+      "settings": "Settings",
+      "viewSite": "View website",
+      "logout": "Log out"
+    },
+    "overview": {
+      "title": "Dashboard",
+      "welcome": "Welcome to the Box Build admin panel.",
+      "recentActivity": "Recent activity",
+      "noActivity": "No recent activity yet.",
+      "siteInfo": "Website contact & social",
+      "siteInfoHint": "These are the same details shown on the public site.",
+      "editSettings": "Edit in Settings",
+      "noSocial": "No social links saved yet."
+    },
+    "stats": {
+      "projects": "Total projects",
+      "publishedProjects": "Published projects",
+      "featuredProjects": "Featured projects",
+      "services": "Services",
+      "clients": "Clients",
+      "unreadMessages": "Unread messages",
+      "media": "Media files"
+    },
+    "projects": {
+      "title": "Projects",
+      "subtitle": "Manage portfolio projects and categories.",
+      "add": "Add project",
+      "edit": "Edit project",
+      "empty": "No projects yet.",
+      "searchPlaceholder": "Search projects…",
+      "columns": {
+        "title": "Title",
+        "category": "Category",
+        "year": "Year",
+        "featured": "Featured",
+        "status": "Status",
+        "actions": "Actions"
+      }
+    },
+    "services": {
+      "title": "Services",
+      "subtitle": "Manage service offerings.",
+      "add": "Add service",
+      "edit": "Edit service",
+      "empty": "No services yet.",
+      "searchPlaceholder": "Search services…"
+    },
+    "clients": {
+      "title": "Clients",
+      "subtitle": "Manage client logos and ordering.",
+      "add": "Add client",
+      "edit": "Edit client",
+      "empty": "No clients yet.",
+      "searchPlaceholder": "Search clients…"
+    },
+    "media": {
+      "title": "Media & website images",
+      "subtitle": "Manage page banners, section images, and the general media library.",
+      "upload": "Upload",
+      "empty": "No media files yet.",
+      "searchPlaceholder": "Search media…",
+      "folder": "Folder",
+      "siteImagesTitle": "Website images",
+      "libraryTitle": "Media library"
+    },
+    "siteImages": {
+      "hint": "Replace banners and section images used across the public site. Changes appear after save.",
+      "replace": "Replace",
+      "clear": "Use default",
+      "emptySlot": "No image",
+      "uploadFailed": "Upload failed. Try again.",
+      "entityHeading": "Project, service & client images",
+      "entityHint": "Covers, galleries, service photos, and logos are managed in their own editors.",
+      "manageProjects": "Manage projects",
+      "manageServices": "Manage services",
+      "manageClients": "Manage clients",
+      "pages": {
+        "global": "Global",
+        "home": "Home",
+        "about": "About Us",
+        "services": "Services",
+        "projects": "Projects",
+        "clients": "Clients",
+        "contact": "Contact Us"
+      }
+    },
+    "socialLinks": {
+      "heading": "Social media links",
+      "hint": "Add any platform with a custom display name and URL. Published links appear on the footer and contact page.",
+      "add": "Add link",
+      "empty": "No social links yet.",
+      "label": "Platform name",
+      "labelPlaceholder": "e.g. LinkedIn",
+      "url": "URL",
+      "icon": "Icon",
+      "published": "Published",
+      "icons": {
+        "instagram": "Instagram",
+        "linkedin": "LinkedIn",
+        "facebook": "Facebook",
+        "x": "X",
+        "youtube": "YouTube",
+        "website": "Website",
+        "link": "Generic link"
+      }
+    },
+    "messages": {
+      "title": "Messages",
+      "subtitle": "Contact form submissions.",
+      "empty": "No messages yet.",
+      "markRead": "Mark as read",
+      "markUnread": "Mark as unread",
+      "from": "From",
+      "received": "Received",
+      "details": "Details",
+      "select": "Select a message",
+      "email": "Email",
+      "phone": "Phone",
+      "service": "Service",
+      "message": "Message"
+    },
+    "content": {
+      "title": "Page content",
+      "subtitle": "Edit bilingual CMS sections.",
+      "page": "Page",
+      "section": "Section",
+      "english": "English",
+      "arabic": "Arabic",
+      "empty": "No content sections found."
+    },
+    "settings": {
+      "title": "Site settings",
+      "subtitle": "Company contact details and flexible social media links.",
+      "companyEn": "Company name (EN)",
+      "companyAr": "Company name (AR)",
+      "phone": "Phone",
+      "email": "Email",
+      "addressEn": "Address (EN)",
+      "addressAr": "Address (AR)",
+      "website": "Website",
+      "socialHeading": "Social media",
+      "socialHint": "Links shown on the public website footer and contact page.",
+      "instagram": "Instagram URL",
+      "instagramHandle": "@BoxBuild_company",
+      "twitter": "Twitter URL",
+      "linkedin": "LinkedIn URL",
+      "facebook": "Facebook URL"
+    },
+    "actions": {
+      "save": "Save",
+      "cancel": "Cancel",
+      "delete": "Delete",
+      "edit": "Edit",
+      "add": "Add",
+      "publish": "Publish",
+      "unpublish": "Unpublish",
+      "featured": "Featured",
+      "unfeatured": "Remove featured",
+      "upload": "Upload",
+      "search": "Search",
+      "actions": "Actions",
+      "confirmDelete": "Delete this item?",
+      "confirmDeleteBody": "This action cannot be undone.",
+      "confirm": "Confirm",
+      "dismiss": "Dismiss"
+    },
+    "form": {
+      "slug": "Slug",
+      "titleEn": "Title (EN)",
+      "titleAr": "Title (AR)",
+      "descriptionEn": "Description (EN)",
+      "descriptionAr": "Description (AR)",
+      "sortOrder": "Sort order",
+      "image": "Image URL",
+      "required": "This field is required.",
+      "scopeEn": "Scope (EN)",
+      "scopeAr": "Scope (AR)",
+      "shortEn": "Short description (EN)",
+      "shortAr": "Short description (AR)",
+      "locationEn": "Location (EN)",
+      "locationAr": "Location (AR)",
+      "year": "Year",
+      "category": "Category",
+      "logo": "Logo",
+      "website": "Website"
+    },
+    "shell": {
+      "admin": "Admin",
+      "demo": "Demo",
+      "menu": "Menu",
+      "closeMenu": "Close menu"
+    },
+    "toast": {
+      "saved": "Changes saved successfully.",
+      "deleted": "Item deleted.",
+      "published": "Published successfully.",
+      "unpublished": "Unpublished successfully.",
+      "uploaded": "Upload complete.",
+      "error": "An error occurred. Please try again.",
+      "networkError": "Network error. Check your connection."
+    },
+    "empty": {
+      "generic": "Nothing to show yet.",
+      "search": "No results for your search."
+    },
+    "gallery": {
+      "title": "Project gallery",
+      "hint": "Upload several photos at once. The main image is used as the cover on the website.",
+      "upload": "Upload images",
+      "uploading": "Uploading…",
+      "empty": "No images yet. Upload photos to build this project's gallery.",
+      "main": "Main image",
+      "setMain": "Set as main",
+      "delete": "Delete image",
+      "confirmDelete": "Delete this image from the gallery?",
+      "invalidFile": "{name}: only JPEG, PNG or WebP up to 5 MB.",
+      "uploadFailed": "Upload failed. Please try again.",
+      "afterCreate": "Save the project first — you will then be able to upload its photos and choose the main image."
+    }
+  }
+}

@@ -1,0 +1,47 @@
+name: Deploy to production
+
+# Every push to main: sync the source to the VPS, build there and restart the
+# service. The server keeps its own .env.local and .data/ (never overwritten).
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up SSH
+        run: |
+          mkdir -p ~/.ssh
+          echo "${{ secrets.SSH_PRIVATE_KEY }}" > ~/.ssh/id_ed25519
+          chmod 600 ~/.ssh/id_ed25519
+          ssh-keyscan -H "${{ secrets.SSH_HOST }}" >> ~/.ssh/known_hosts
+
+      - name: Sync source to server
+        run: |
+          rsync -az --delete \
+            --exclude '.git' --exclude '.github' \
+            --exclude 'node_modules' --exclude '.next' \
+            --exclude '.data' --exclude '.cache' \
+            --exclude '.env' --exclude '.env.*' \
+            ./ "deploy@${{ secrets.SSH_HOST }}:/var/www/boxbuild/app/"
+
+      - name: Install, build and restart
+        run: |
+          ssh "deploy@${{ secrets.SSH_HOST }}" 'bash -se' <<'EOF'
+          set -euo pipefail
+          cd /var/www/boxbuild/app
+          npm ci --no-audit --no-fund
+          npm run build
+          sudo /usr/bin/systemctl restart boxbuild
+          sleep 4
+          curl -fsS -o /dev/null -w "health: %{http_code}\n" http://127.0.0.1:3000/en
+          EOF

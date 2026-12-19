@@ -1,0 +1,712 @@
+[
+  {
+    "id": "55555555-5555-5555-5555-555555001900",
+    "project_id": "33333333-3333-3333-3333-333333333001",
+    "image_url": "/images/projects/banners/king-abdullah-financial-city.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 0,
+    "is_cover": true,
+    "created_at": "2026-12-16T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555001001",
+    "project_id": "33333333-3333-3333-3333-333333333001",
+    "image_url": "/images/projects/king-abdullah-financial-city/01.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 1,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555001002",
+    "project_id": "33333333-3333-3333-3333-333333333001",
+    "image_url": "/images/projects/king-abdullah-financial-city/02.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 2,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555001003",
+    "project_id": "33333333-3333-3333-3333-333333333001",
+    "image_url": "/images/projects/king-abdullah-financial-city/03.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 3,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555001004",
+    "project_id": "33333333-3333-3333-3333-333333333001",
+    "image_url": "/images/projects/king-abdullah-financial-city/04.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 4,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555001005",
+    "project_id": "33333333-3333-3333-3333-333333333001",
+    "image_url": "/images/projects/king-abdullah-financial-city/05.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 5,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555001006",
+    "project_id": "33333333-3333-3333-3333-333333333001",
+    "image_url": "/images/projects/king-abdullah-financial-city/06.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 6,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555002900",
+    "project_id": "33333333-3333-3333-3333-333333333002",
+    "image_url": "/images/projects/banners/adwaa-al-hidaya-schools.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 0,
+    "is_cover": true,
+    "created_at": "2026-12-16T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555002001",
+    "project_id": "33333333-3333-3333-3333-333333333002",
+    "image_url": "/images/projects/adwaa-al-hidaya-schools/02.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 1,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555002002",
+    "project_id": "33333333-3333-3333-3333-333333333002",
+    "image_url": "/images/projects/adwaa-al-hidaya-schools/01.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 2,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555003900",
+    "project_id": "33333333-3333-3333-3333-333333333003",
+    "image_url": "/images/projects/banners/gulf-training-company.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 0,
+    "is_cover": true,
+    "created_at": "2026-12-16T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555003001",
+    "project_id": "33333333-3333-3333-3333-333333333003",
+    "image_url": "/images/projects/gulf-training-company/01.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 1,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555003002",
+    "project_id": "33333333-3333-3333-3333-333333333003",
+    "image_url": "/images/projects/gulf-training-company/02.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 2,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555003003",
+    "project_id": "33333333-3333-3333-3333-333333333003",
+    "image_url": "/images/projects/gulf-training-company/03.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 3,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555004900",
+    "project_id": "33333333-3333-3333-3333-333333333004",
+    "image_url": "/images/projects/banners/villa-hittin-riyadh.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 0,
+    "is_cover": true,
+    "created_at": "2026-12-16T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555004001",
+    "project_id": "33333333-3333-3333-3333-333333333004",
+    "image_url": "/images/projects/villa-hittin-riyadh/01.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 1,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555005900",
+    "project_id": "33333333-3333-3333-3333-333333333005",
+    "image_url": "/images/projects/banners/al-jawf-college-education.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 0,
+    "is_cover": true,
+    "created_at": "2026-12-16T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555005001",
+    "project_id": "33333333-3333-3333-3333-333333333005",
+    "image_url": "/images/projects/al-jawf-college-education/02.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 1,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555005002",
+    "project_id": "33333333-3333-3333-3333-333333333005",
+    "image_url": "/images/projects/al-jawf-college-education/01.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 2,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555006900",
+    "project_id": "33333333-3333-3333-3333-333333333006",
+    "image_url": "/images/projects/banners/tabuk-mall.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 0,
+    "is_cover": true,
+    "created_at": "2026-12-16T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555006001",
+    "project_id": "33333333-3333-3333-3333-333333333006",
+    "image_url": "/images/projects/tabuk-mall/01.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 1,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555007900",
+    "project_id": "33333333-3333-3333-3333-333333333007",
+    "image_url": "/images/projects/banners/hafar-al-batin-mall.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 0,
+    "is_cover": true,
+    "created_at": "2026-12-16T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555007001",
+    "project_id": "33333333-3333-3333-3333-333333333007",
+    "image_url": "/images/projects/hafar-al-batin-mall/01.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 1,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555008900",
+    "project_id": "33333333-3333-3333-3333-333333333008",
+    "image_url": "/images/projects/banners/haqql-girls-college.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 0,
+    "is_cover": true,
+    "created_at": "2026-12-16T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555008001",
+    "project_id": "33333333-3333-3333-3333-333333333008",
+    "image_url": "/images/projects/haqql-girls-college/01.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 1,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555008002",
+    "project_id": "33333333-3333-3333-3333-333333333008",
+    "image_url": "/images/projects/haqql-girls-college/02.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 2,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555008003",
+    "project_id": "33333333-3333-3333-3333-333333333008",
+    "image_url": "/images/projects/haqql-girls-college/03.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 3,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555008004",
+    "project_id": "33333333-3333-3333-3333-333333333008",
+    "image_url": "/images/projects/haqql-girls-college/04.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 4,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555009900",
+    "project_id": "33333333-3333-3333-3333-333333333009",
+    "image_url": "/images/projects/banners/higher-community-medical.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 0,
+    "is_cover": true,
+    "created_at": "2026-12-16T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555009001",
+    "project_id": "33333333-3333-3333-3333-333333333009",
+    "image_url": "/images/projects/higher-community-medical/02.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 1,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555009002",
+    "project_id": "33333333-3333-3333-3333-333333333009",
+    "image_url": "/images/projects/higher-community-medical/01.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 2,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555010900",
+    "project_id": "33333333-3333-3333-3333-333333333010",
+    "image_url": "/images/projects/banners/electricity-company-club-dawadmi.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 0,
+    "is_cover": true,
+    "created_at": "2026-12-16T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555010001",
+    "project_id": "33333333-3333-3333-3333-333333333010",
+    "image_url": "/images/projects/electricity-company-club-dawadmi/01.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 1,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555010002",
+    "project_id": "33333333-3333-3333-3333-333333333010",
+    "image_url": "/images/projects/electricity-company-club-dawadmi/02.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 2,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555010003",
+    "project_id": "33333333-3333-3333-3333-333333333010",
+    "image_url": "/images/projects/electricity-company-club-dawadmi/03.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 3,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555011900",
+    "project_id": "33333333-3333-3333-3333-333333333011",
+    "image_url": "/images/projects/banners/najran-university.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 0,
+    "is_cover": true,
+    "created_at": "2026-12-16T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555011001",
+    "project_id": "33333333-3333-3333-3333-333333333011",
+    "image_url": "/images/projects/najran-university/01.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 1,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555011002",
+    "project_id": "33333333-3333-3333-3333-333333333011",
+    "image_url": "/images/projects/najran-university/02.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 2,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555012900",
+    "project_id": "33333333-3333-3333-3333-333333333012",
+    "image_url": "/images/projects/banners/al-hammadi-hospital.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 0,
+    "is_cover": true,
+    "created_at": "2026-12-16T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555012001",
+    "project_id": "33333333-3333-3333-3333-333333333012",
+    "image_url": "/images/projects/al-hammadi-hospital/01.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 1,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555013900",
+    "project_id": "33333333-3333-3333-3333-333333333013",
+    "image_url": "/images/projects/banners/al-nasr-club-coffee.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 0,
+    "is_cover": true,
+    "created_at": "2026-12-16T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555013001",
+    "project_id": "33333333-3333-3333-3333-333333333013",
+    "image_url": "/images/projects/al-nasr-club-coffee/01.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 1,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555014900",
+    "project_id": "33333333-3333-3333-3333-333333333014",
+    "image_url": "/images/projects/banners/al-takhasosi-palace.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 0,
+    "is_cover": true,
+    "created_at": "2026-12-16T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555014001",
+    "project_id": "33333333-3333-3333-3333-333333333014",
+    "image_url": "/images/projects/al-takhasosi-palace/02.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 1,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555014002",
+    "project_id": "33333333-3333-3333-3333-333333333014",
+    "image_url": "/images/projects/al-takhasosi-palace/01.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 2,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555014003",
+    "project_id": "33333333-3333-3333-3333-333333333014",
+    "image_url": "/images/projects/al-takhasosi-palace/03.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 3,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555014004",
+    "project_id": "33333333-3333-3333-3333-333333333014",
+    "image_url": "/images/projects/al-takhasosi-palace/04.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 4,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555014005",
+    "project_id": "33333333-3333-3333-3333-333333333014",
+    "image_url": "/images/projects/al-takhasosi-palace/05.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 5,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555014006",
+    "project_id": "33333333-3333-3333-3333-333333333014",
+    "image_url": "/images/projects/al-takhasosi-palace/06.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 6,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555015900",
+    "project_id": "33333333-3333-3333-3333-333333333015",
+    "image_url": "/images/projects/banners/financial-center-tower-506.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 0,
+    "is_cover": true,
+    "created_at": "2026-12-16T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555015001",
+    "project_id": "33333333-3333-3333-3333-333333333015",
+    "image_url": "/images/projects/financial-center-tower-506/01.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 1,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555015002",
+    "project_id": "33333333-3333-3333-3333-333333333015",
+    "image_url": "/images/projects/financial-center-tower-506/02.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 2,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555016900",
+    "project_id": "33333333-3333-3333-3333-333333333016",
+    "image_url": "/images/projects/banners/lareen-suite.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 0,
+    "is_cover": true,
+    "created_at": "2026-12-16T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555016001",
+    "project_id": "33333333-3333-3333-3333-333333333016",
+    "image_url": "/images/projects/lareen-suite/01.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 1,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555017900",
+    "project_id": "33333333-3333-3333-3333-333333333017",
+    "image_url": "/images/projects/banners/the-park-mall-taif.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 0,
+    "is_cover": true,
+    "created_at": "2026-12-16T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555017001",
+    "project_id": "33333333-3333-3333-3333-333333333017",
+    "image_url": "/images/projects/the-park-mall-taif/01.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 1,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555017002",
+    "project_id": "33333333-3333-3333-3333-333333333017",
+    "image_url": "/images/projects/the-park-mall-taif/02.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 2,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555017003",
+    "project_id": "33333333-3333-3333-3333-333333333017",
+    "image_url": "/images/projects/the-park-mall-taif/03.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 3,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555018900",
+    "project_id": "33333333-3333-3333-3333-333333333018",
+    "image_url": "/images/projects/banners/bank-al-bilad.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 0,
+    "is_cover": true,
+    "created_at": "2026-12-16T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555018001",
+    "project_id": "33333333-3333-3333-3333-333333333018",
+    "image_url": "/images/projects/bank-al-bilad/01.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 1,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555018002",
+    "project_id": "33333333-3333-3333-3333-333333333018",
+    "image_url": "/images/projects/bank-al-bilad/02.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 2,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555019900",
+    "project_id": "33333333-3333-3333-3333-333333333019",
+    "image_url": "/images/projects/banners/riyadh-banks.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 0,
+    "is_cover": true,
+    "created_at": "2026-12-16T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555019001",
+    "project_id": "33333333-3333-3333-3333-333333333019",
+    "image_url": "/images/projects/riyadh-banks/01.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 1,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555020900",
+    "project_id": "33333333-3333-3333-3333-333333333020",
+    "image_url": "/images/projects/banners/tharawat-holding.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 0,
+    "is_cover": true,
+    "created_at": "2026-12-16T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555020001",
+    "project_id": "33333333-3333-3333-3333-333333333020",
+    "image_url": "/images/projects/tharawat-holding/01.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 1,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555020002",
+    "project_id": "33333333-3333-3333-3333-333333333020",
+    "image_url": "/images/projects/tharawat-holding/02.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 2,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555020003",
+    "project_id": "33333333-3333-3333-3333-333333333020",
+    "image_url": "/images/projects/tharawat-holding/03.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 3,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555020004",
+    "project_id": "33333333-3333-3333-3333-333333333020",
+    "image_url": "/images/projects/tharawat-holding/04.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 4,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555021900",
+    "project_id": "33333333-3333-3333-3333-333333333021",
+    "image_url": "/images/projects/banners/ibis-riyadh-hotel.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 0,
+    "is_cover": true,
+    "created_at": "2026-12-16T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555021001",
+    "project_id": "33333333-3333-3333-3333-333333333021",
+    "image_url": "/images/projects/ibis-riyadh-hotel/01.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 1,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555021002",
+    "project_id": "33333333-3333-3333-3333-333333333021",
+    "image_url": "/images/projects/ibis-riyadh-hotel/02.jpg",
+    "alt_en": null,
+    "alt_ar": null,
+    "sort_order": 2,
+    "is_cover": false,
+    "created_at": "2010-01-01T00:00:00.000Z"
+  }
+]

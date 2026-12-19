@@ -18,6 +18,11 @@ export function getAdminPassword(): string | null {
   return isProd() ? null : DEV_PASSWORD;
 }
 
+/** Admin login email (optional locally; set ADMIN_EMAIL on the server). */
+export function getAdminEmail(): string | null {
+  return process.env.ADMIN_EMAIL?.trim() || null;
+}
+
 function getSecret(): string | null {
   const fromEnv = process.env.ADMIN_SESSION_SECRET;
   if (fromEnv) return fromEnv;

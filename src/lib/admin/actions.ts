@@ -34,7 +34,7 @@ import {
   getAdminSession,
   setDemoAdminCookie,
 } from "@/lib/admin/auth";
-import { getAdminPassword } from "@/lib/admin/demo-token";
+import { getAdminEmail, getAdminPassword } from "@/lib/admin/demo-token";
 import type {
   Client,
   ContactMessage,
@@ -142,6 +142,10 @@ export async function loginAction(
   const adminPassword = getAdminPassword();
   if (!adminPassword) {
     return { success: false, error: "config" };
+  }
+  const adminEmail = getAdminEmail();
+  if (adminEmail && email.toLowerCase() !== adminEmail.toLowerCase()) {
+    return { success: false, error: "invalid" };
   }
   if (password !== adminPassword) {
     return { success: false, error: "invalid" };

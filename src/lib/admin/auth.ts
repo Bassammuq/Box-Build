@@ -3,7 +3,11 @@ import { redirect } from "@/i18n/navigation";
 import { createClient } from "@/lib/supabase/server";
 import { isSupabaseConfigured } from "@/lib/supabase/client";
 import type { AppLocale } from "@/i18n/routing";
-import { createDemoToken, verifyDemoToken } from "@/lib/admin/demo-token";
+import {
+  createDemoToken,
+  getAdminEmail,
+  verifyDemoToken,
+} from "@/lib/admin/demo-token";
 
 export const DEMO_COOKIE_NAME = "bb_admin_demo";
 export const DEMO_COOKIE_MAX_AGE = 60 * 60 * 24 * 7;
@@ -47,7 +51,7 @@ export async function getAdminSession(): Promise<AdminSession | null> {
   }
 
   if (await isDemoAdmin()) {
-    return { email: "demo@boxbuild.local", demo: true };
+    return { email: getAdminEmail() ?? "demo@boxbuild.local", demo: true };
   }
 
   return null;

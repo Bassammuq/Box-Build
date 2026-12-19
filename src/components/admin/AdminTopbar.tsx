@@ -29,9 +29,12 @@ export function AdminTopbar({ session, showDemoBanner }: AdminTopbarProps) {
     router.replace(pathname, { locale: next });
   }
 
+  // Demo banner/badge are local-development hints only; hidden on the live site.
+  const isDev = process.env.NODE_ENV !== "production";
   const demo =
-    showDemoBanner ??
-    (session.demo || (!isSupabaseConfigured() && session.demo));
+    isDev &&
+    (showDemoBanner ??
+      (session.demo || (!isSupabaseConfigured() && session.demo)));
 
   return (
     <header className="border-b border-border bg-white">
@@ -43,7 +46,7 @@ export function AdminTopbar({ session, showDemoBanner }: AdminTopbarProps) {
       <div className="flex flex-wrap items-center justify-between gap-3 px-4 py-3 md:px-6">
         <p className="text-sm text-charcoal-400">
           <span className="font-medium text-charcoal">{session.email}</span>
-          {session.demo ? (
+          {session.demo && isDev ? (
             <span className="ms-2 rounded bg-charcoal/10 px-2 py-0.5 text-[10px] uppercase">
               {t("shell.demo")}
             </span>

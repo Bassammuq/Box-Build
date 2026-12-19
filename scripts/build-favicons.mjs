@@ -1,55 +1,44 @@
 /**
- * Generates the site icons from public/logo.png: the building mark in white on
- * a brand-teal tile (the wordmark is unreadable at favicon sizes).
+ * Generates the site icons from scripts/favicon-source.jpg (the Box Build logo
+ * on its dark slate background).
  *
  *   node scripts/build-favicons.mjs
  *
  * Outputs (Next.js App Router file conventions, picked up automatically):
- *   src/app/favicon.ico    16/32/48 multi-size, rounded tile
- *   src/app/icon.png       512x512, rounded tile
- *   src/app/apple-icon.png 180x180, full-bleed tile (iOS rounds it itself)
+ *   src/app/favicon.ico    16/32/48 — buildings only (text is unreadable that small)
+ *   src/app/icon.png       512x512  — full logo, rounded corners
+ *   src/app/apple-icon.png 180x180  — full logo, square (iOS rounds it itself)
  */
 import sharp from "sharp";
 import { writeFileSync } from "node:fs";
 
-const SRC = "public/logo.png";
-const TEAL = { r: 0, g: 168, b: 176 }; // matches the logo's building colour
-// Building mark bounds inside the 1024x929 logo (with a little breathing room).
-const MARK = { left: 110, top: 95, width: 812, height: 365 };
+const SRC = "scripts/favicon-source.jpg"; // 827 x 822
+// Square crops (left/top/side) in source pixels.
+const FULL_LOGO = { left: 150, top: 170, width: 540, height: 540 };
+// Buildings only (wide crop), centred on the slate background colour.
+const BUILDINGS = { left: 198, top: 238, width: 444, height: 214 };
+const BG = { r: 55, g: 64, b: 73, alpha: 1 };
 
-const markAlpha = await sharp(SRC).extract(MARK).toBuffer();
-// Recolour the mark to solid white, keeping its alpha.
-const whiteMark = await sharp({
-  create: { width: MARK.width, height: MARK.height, channels: 4, background: "#ffffff" },
-})
-  .composite([{ input: markAlpha, blend: "dest-in" }])
-  .png()
-  .toBuffer();
-
-async function tile(size, { radius = 0.22, markWidth = 0.7 } = {}) {
-  const w = Math.round(size * markWidth);
-  const mark = await sharp(whiteMark).resize({ width: w, kernel: "lanczos3" }).toBuffer();
+async function render(crop, size, radius) {
+  const base = await sharp(SRC)
+    .extract(crop)
+    .resize(size, size, { fit: "contain", background: BG, kernel: "lanczos3" })
+    .png()
+    .toBuffer();
+  if (!radius) return base;
   const r = Math.round(size * radius);
   const mask = Buffer.from(
     `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}"><rect width="${size}" height="${size}" rx="${r}" ry="${r}"/></svg>`
   );
-  const base = await sharp({
-    create: { width: size, height: size, channels: 4, background: { ...TEAL, alpha: 1 } },
-  })
-    .composite([{ input: mark, gravity: "centre" }])
-    .png()
-    .toBuffer();
-  return radius > 0
-    ? sharp(base).composite([{ input: mask, blend: "dest-in" }]).png().toBuffer()
-    : base;
+  return sharp(base).composite([{ input: mask, blend: "dest-in" }]).png().toBuffer();
 }
 
-writeFileSync("src/app/icon.png", await tile(512));
-writeFileSync("src/app/apple-icon.png", await tile(180, { radius: 0, markWidth: 0.68 }));
+writeFileSync("src/app/icon.png", await render(FULL_LOGO, 512, 0.18));
+writeFileSync("src/app/apple-icon.png", await render(FULL_LOGO, 180, 0));
 
 // favicon.ico with PNG-encoded entries
 const sizes = [16, 32, 48];
-const pngs = await Promise.all(sizes.map((s) => tile(s, { radius: 0.2, markWidth: 0.78 })));
+const pngs = await Promise.all(sizes.map((s) => render(BUILDINGS, s, 0.18)));
 const header = Buffer.alloc(6);
 header.writeUInt16LE(0, 0); // reserved
 header.writeUInt16LE(1, 2); // type: icon

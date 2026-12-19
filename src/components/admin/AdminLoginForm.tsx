@@ -48,7 +48,7 @@ export function AdminLoginForm() {
           name="email"
           type="email"
           required
-          placeholder="admin@boxbuild.info"
+          placeholder="name@example.com"
         />
         <FormField
           label={t("password")}
